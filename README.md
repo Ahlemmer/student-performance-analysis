@@ -28,7 +28,9 @@ To run this notebook, you will need Python 3.x, Jupyter, and the following libra
 * `scipy`
 * `statsmodels`
 
-**Installation:**
-You can install them via your terminal or command prompt:
-```bash
-pip install pandas matplotlib seaborn numpy scipy statsmodels jupyter
+## 🚀 How to Run
+
+1. Clone this repository or download the Jupyter Notebook (`.ipynb`).
+2. Open the notebook in **Jupyter Notebook** or **JupyterLab**.
+3. Run the cells from top to bottom to execute the analysis.
+
